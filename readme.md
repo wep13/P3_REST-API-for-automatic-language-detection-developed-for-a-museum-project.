@@ -1,3 +1,10 @@
+<img width="259" height="101" alt="image" src="https://github.com/user-attachments/assets/85f47684-bad1-42eb-b478-a9edecb2067e" />
+
+
+> **Project of the Master in AI Development — Module “Language Recognition API”**  
+> Student: Michele Assirelli
+
+
 # Language Recognition API
 
 A REST API developed with **FastAPI** to identify whether a text is written in **Italian (IT), English (EN), or German (DE)** using a pre-trained machine learning model.
